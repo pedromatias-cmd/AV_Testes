@@ -1,0 +1,146 @@
+:root {
+  --primary: #2563eb;
+  --primary-dark: #1e40af;
+  --bg-body: #f0f4f8;
+  --white: #ffffff;
+  --text-dark: #334155;
+  --error: #ef4444;
+  --success: #10b981;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-body);
+  color: var(--text-dark);
+}
+
+.container-app {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.header {
+  text-align: center;
+  color: var(--primary);
+  margin-bottom: 30px;
+}
+
+.calc-card {
+  background: var(--white);
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input, select {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 16px;
+  flex: 1;
+}
+
+select {
+  flex: 0.5;
+  background-color: var(--bg-body);
+  font-weight: bold;
+}
+
+.button-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(60px, 1fr));
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn-op {
+  padding: 15px;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-op:hover {
+  background-color: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+.btn-op:active {
+  transform: translateY(0);
+}
+
+.result-box {
+  margin-top: 20px;
+  padding: 15px;
+  text-align: center;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.success { background: #dcfce7; color: var(--success); }
+.error { background: #fee2e2; color: var(--error); }
+
+.history-section {
+  background: var(--white);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.history-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.btn-clear {
+  background: transparent;
+  color: var(--error);
+  border: 1px solid var(--error);
+  padding: 5px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-clear:hover { background: var(--error); color: white; }
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th {
+  text-align: left;
+  padding: 12px;
+  border-bottom: 2px solid var(--bg-body);
+  color: var(--primary);
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 14px;
+}
+
+.op-name { font-weight: 600; text-transform: capitalize; }
+.txt-success { color: var(--success); }
+.txt-error { color: var(--error); }
